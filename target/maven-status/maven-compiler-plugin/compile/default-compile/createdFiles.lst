@@ -1,0 +1,9 @@
+Mediator.class
+Main.class
+searchMessagesByUser.class
+IterableByUser.class
+User.class
+MessageMemento.class
+ChatServer.class
+ChatHistory.class
+Message.class
